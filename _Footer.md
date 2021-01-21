@@ -1,0 +1,1 @@
+ Default documentation for Ospic application
